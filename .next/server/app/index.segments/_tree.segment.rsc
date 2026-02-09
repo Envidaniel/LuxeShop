@@ -7,4 +7,4 @@
 :HL["/premium-white-cotton-shirt-elegant.jpg","image"]
 :HL["/luxury-minimalist-watch-elegant.jpg","image"]
 :HL["/luxury-silk-scarf-elegant-pattern.jpg","image"]
-0:{"buildId":"zy-tukN-0gq79mV6QqWK9","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+0:{"buildId":"3iq32aolYPeO5Qa8hy-pf","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
